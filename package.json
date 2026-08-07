@@ -1,7 +1,8 @@
 {
-  "name": "react-router-assignment",
+  "name": "northshore-retreats",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
+  "description": "A curated getaway booking experience for scenic retreats and local escapes.",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -19,6 +20,6 @@
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "^6.0.2",
     "oxlint": "^1.69.0",
-    "vite": "^8.1.0"
+    "vite": "^8.2.1"
   }
 }
